@@ -1,0 +1,6 @@
+# Keep every file as it is.
+* -text
+*.exe binary
+*.bin binary
+*.pdf binary
+*.inc linguist-language=Assembly

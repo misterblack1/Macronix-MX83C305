@@ -1,0 +1,7 @@
+*.obj
+*.err
+*.map
+*.bin
+*.BIN
+!bios/ami_mx_ext.bin
+__pycache__/
